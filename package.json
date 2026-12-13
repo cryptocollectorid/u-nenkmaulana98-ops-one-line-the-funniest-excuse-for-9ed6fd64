@@ -1,1 +1,1 @@
-{"license":"MIT","name":"u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
+{"description":"One line: the funniest excuse for being late.","license":"MIT","main":"main.ts","name":"u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
